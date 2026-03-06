@@ -30,14 +30,18 @@
   transition: all 0.3s ease;
 }
 
-.navbar__btn {
+.navbar_btn {
   background-color: #f79420;
   color: white;
-  width: 274px;
-  height: 76px;
-  padding: 15px 20px;
-  font-size: 1.5rem;
-  transition: background-color 0.3s ease;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 20px;
+  transition: var(--transition);
+  padding: 0.75rem 1rem;
+  text-decoration: none;
+  display: inline-block;
 }
 .icon:hover {
   color: white;
@@ -45,7 +49,7 @@
 }
 
 .navbar .nav-link {
-  color: #f79420;
+  color: #0a0a0a;
   font-size: 1.25rem;
   line-height: 30.12px;
 }
@@ -92,7 +96,7 @@ body {
 }
 
 .index-page .img-fluid:hover {
-  transform: scale(1.05);
+  transform: scale(1.01);
 }
 
 /* Flexbox for Quote Section */
@@ -137,7 +141,7 @@ body {
 /* Responsive Grid Layout for Images */
 @media (min-width: 768px) {
   .row .col-md-4 {
-    margin-bottom: 20px;
+    margin-bottom: 0;
     padding-inline: 0;
   }
 
@@ -163,9 +167,14 @@ body {
 
 /* Hero section heading */
 .index-page .custom-heading {
-  font-family: Mulish, sans-serif;
+  font-family: "Tilt Neon", sans-serif;
   color: #f79420;
   text-align: center;
+font-weight: 700;
+font-style: Bold;
+font-size: 60px;
+line-height: 100%;
+
 }
 
 /* Hero section paragraph */
@@ -191,9 +200,13 @@ body {
 
 /* Responsive adjustments */
 @media (max-width: 768px) {
-  .index-page .para {
-    font-size: 1.125rem;
-  }
+  .index-page .custom-heading
+    {
+      font-size: 32px;
+    }
+    .index-page .para br{
+      display: none;
+    }
 
   .index-page .image-container {
     flex-direction: column;
@@ -219,7 +232,7 @@ body {
 }
 
 .index-page .text-center {
-  margin-top: 150px;
+  margin: 8vh 0;
 }
 
 .index-page .rounded {
@@ -941,7 +954,7 @@ canvas {
   }
 }
 .homepage-hero {
-  height: 90vh;
+  height: 70vh;
   position: relative;
   overflow-y: hidden;
   overflow-x: hidden;
@@ -1001,7 +1014,7 @@ canvas {
 /* Larger phones */
 @media screen and (max-width: 768px) {
   .homepage-hero {
-    height: 80vh;
+    height: 60vh;
   }
   .homepage-hero-title {
     position: absolute;
@@ -1024,8 +1037,9 @@ canvas {
 /* Larger phones */
 @media screen and (max-width: 576px) {
   .homepage-hero {
-    height: 80vh;
+    height: 60vh;
   }
+ 
   .homepage-hero-title {
     position: absolute;
     top: 20%;
@@ -1046,9 +1060,7 @@ canvas {
 
 /* Larger phones */
 @media screen and (max-width: 430px) {
-  .homepage-hero {
-    height: 80vh;
-  }
+ 
   .homepage-hero-title {
     position: absolute;
     top: 20%;
@@ -1069,9 +1081,7 @@ canvas {
 
 /* Smaller phones */
 @media screen and (max-width: 375px) {
-  .homepage-hero {
-    height: 100vh;
-  }
+ 
   .homepage-hero-title {
     position: absolute;
     top: 20%;
